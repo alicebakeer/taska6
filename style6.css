@@ -1,0 +1,103 @@
+body {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+  font-family: sans-serif;
+  font-weight: bold;
+  font-size: 16px;
+}
+
+.parent {
+  width: 100%;
+  background-color: rgb(173, 22, 22);
+}
+
+.navbar {
+  display: grid;
+  justify-content: center;
+}
+
+.ul-list {
+  display: grid;
+  grid-template-columns: repeat(5, auto); 
+  gap: 20px;
+  padding: 20px;
+}
+
+li {
+  list-style: none;
+  position: relative; 
+}
+
+li a {
+  text-decoration: none;
+  color: white;
+  padding: 10px 15px;
+  display: block;
+  border-radius: 10px;
+}
+
+li a:hover {
+  background-color: red;
+}
+
+.child {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background-color: black;
+  padding: 10px;
+  border-radius: 10px;
+  min-width: 150px;
+}
+
+li:hover .child {
+  display: block;
+}
+
+.child li {
+  padding: 5px 0;
+}
+.parent2 {
+  display: grid;
+  grid-template-columns: 250px 1fr; 
+  gap: 100px;
+  padding: 20px;
+  background-color: lightgray;
+}
+
+.parent3 {
+  display: grid;
+  gap: 10px;
+}
+button {
+  width: 100px;
+}
+
+.parent2 img {
+  width: 850px;
+  height: auto;
+}
+button {
+  padding: 10px 20px;
+  font-size: 16px;
+  border: none;
+  border-radius: 5px;
+  background-color: rgb(173, 22, 22);
+  color: white;
+  cursor: pointer;
+  width: 300px;
+}
+button:hover {
+  background-color: black;
+}
+.footer-text {
+  text-align: center;
+  padding: 20px;
+  background-color: rgb(173, 22, 22);
+  color: white;
+}
+i{
+    margin-right: 5px;
+}
